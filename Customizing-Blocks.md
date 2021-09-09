@@ -43,6 +43,8 @@ Can be any natural number. Token amount that required to exchange this item. 1 b
 
 Can be true or false. If it is a reward, it will be automatically unlocked once a player unlocks all normal item in the same namespace. false by default.
 
+***
+
 ### *These following options are available only when `template` is not specified:*
 
 ### `renderType` or `renderTypes`
@@ -67,7 +69,7 @@ Sets block random offset type. Can be "NONE", "XYZ" or "XZ". "NONE" by default.
 
 ### Examples
 
-glass.json
+#### glass.json
 
 ```json
 {
