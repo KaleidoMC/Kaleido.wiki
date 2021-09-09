@@ -33,7 +33,9 @@ Allowed values:
 
 ### `behavior` or `behaviors`
 
-Can be string or object, or a list of them.
+Behavior provides the ability to define interactive behaviors, like right-clicking block to sit there, or switch to another block.
+
+Can be string or object, or a list of them. A string is equivalent to a object that only specifies the type to the string. You can define multiple behaviors using "behaviors".
 
 ### `price`
 
@@ -68,6 +70,12 @@ Can be true or false. Makes block behave like glass block. No shade and culling 
 Sets block random offset type. Can be "NONE", "XYZ" or "XZ". "NONE" by default.
 
 ### Examples
+
+#### default.json
+
+```json
+{}
+```
 
 #### glass.json
 
