@@ -86,3 +86,11 @@ Sets block random offset type. Can be "NONE", "XYZ" or "XZ". "NONE" by default.
    "glass": true
 }
 ```
+
+#### custom-shape.json
+
+```json
+{
+   "shape":"VoxelShapes.join(Block.box(7.5, 0, 0, 8, 1, 1), Block.box(0, 0, 3, 12, 1, 16), IBooleanFunction.OR)"
+}
+```
