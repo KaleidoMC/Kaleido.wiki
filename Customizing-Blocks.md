@@ -33,4 +33,4 @@ Allowed values:
 
 ### `renderType` or `renderTypes`
 
-Sets rendering layer for texture. Can be: "solid", "cutout", "cutoutMipped" or "translucent". "cutout" by default.
+Sets rendering layer for texture. Can be: "solid", "cutout", "cutoutMipped" or "translucent". "solid" by default.
