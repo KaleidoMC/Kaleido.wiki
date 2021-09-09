@@ -22,7 +22,7 @@ All options are optional, which means you can simply put an empty object (`{}`) 
 
 ### `template`
 
-Use pre-defined behaviors. Once specified, some options may not work.
+Uses pre-defined behaviors. Once specified, some options may not work.
 
 Allowed values:
  - "block": Standard solid block, like stone or diamond block.
@@ -31,6 +31,32 @@ Allowed values:
  - "directional": Solid block has 6 directional facing, like piston or observer block.
  - "pillar": Solid rotatable pillar, like log block.
 
+### `price`
+
+Can be any natural number. Token amount that required to exchange this item. 1 by default.
+
+### `reward`
+
+Can be true or false. If it is a reward, it will be automatically unlocked once a player unlocks all normal item in the same namespace. false by default.
+
+### *These following options are available only when `template` is not specified:*
+
 ### `renderType` or `renderTypes`
 
 Sets rendering layer for texture. Can be: "solid", "cutout", "cutoutMipped" or "translucent". "solid" by default.
+
+### `shape`
+
+Sets block's shape. Can be "empty", "block", or result from BlockBench's VoxelShape Generators plugin. "empty" by default.
+
+### `noCollision`
+
+Can be true or false. Removes collision shape. false by default.
+
+### `glass`
+
+Can be true or false. Makes block behave like glass block. No shade and culling face. false by default.
+
+### `offset`
+
+Sets block random offset type. Can be "NONE", "XYZ" or "XZ". "NONE" by default.
