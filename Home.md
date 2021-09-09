@@ -6,7 +6,7 @@ Kaleido is a Forge mod that allows you to import customized blocks and items via
 
 [Mod Page](https://www.curseforge.com/minecraft/mc-mods/kaleido)
 
-## Environment
+## Environments
  - Forge 1.16.5 latest
  - Kiwi latest
  - Besides, for ease of installing packs, it's recommended to install  a global pack loader mod. In this guide we will use [OpenLoader](https://www.curseforge.com/minecraft/mc-mods/open-loader).
