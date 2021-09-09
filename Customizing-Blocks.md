@@ -31,6 +31,10 @@ Allowed values:
  - "directional": Solid block has 6 directional facing, like piston or observer block.
  - "pillar": Solid rotatable pillar, like log block.
 
+### `behavior` or `behaviors`
+
+Can be string or object, or a list of them.
+
 ### `price`
 
 Can be any natural number. Token amount that required to exchange this item. 1 by default.
@@ -43,7 +47,7 @@ Can be true or false. If it is a reward, it will be automatically unlocked once 
 
 ### `renderType` or `renderTypes`
 
-Sets rendering layer for texture. Can be: "solid", "cutout", "cutoutMipped" or "translucent". "solid" by default.
+Sets rendering layer for texture. Can be: "solid", "cutout", "cutoutMipped", "translucent", or a list of them. "solid" by default.
 
 ### `shape`
 
@@ -60,3 +64,15 @@ Can be true or false. Makes block behave like glass block. No shade and culling 
 ### `offset`
 
 Sets block random offset type. Can be "NONE", "XYZ" or "XZ". "NONE" by default.
+
+### Examples
+
+glass.json
+
+```json
+{
+   "shape": "block",
+   "renderType": "cutout",
+   "glass": true
+}
+```
