@@ -20,7 +20,7 @@ But here are few points:
 
 All options are optional, which means you can simply put an empty object (`{}`) as content.
 
-### template
+### `template`
 
 Use pre-defined behaviors. Once specified, some options may not work.
 
@@ -30,3 +30,7 @@ Allowed values:
  - "horizontal": Solid block has 4 horizontal facing, like carved pumpkin or glazed terracotta.
  - "directional": Solid block has 6 directional facing, like piston or observer block.
  - "pillar": Solid rotatable pillar, like log block.
+
+### `renderType` or `renderTypes`
+
+Sets rendering layer for texture. Can be: "solid", "cutout", "cutoutMipped" or "translucent". "cutout" by default.
