@@ -21,3 +21,13 @@ Now we have a Yuushya pack for your testing. (Artists: Cocofish&Xiao2)
 4. Press F3+T to reload resources
 5. Now you should be able to find your newly-added blocks in decorations creative inventory tab. Or use Kaleido's woodworking bench.
 
+**Note: Kaleido is not responsible for the problems caused by the version update. Please backup before updating.**
+
+## Importing Cocricot Mod Blocks
+
+1. Download Java 1.12.2-Resourcepack & Mod from [Cocricot official website](https://cocricot.pics/)
+2. Extract the mod from the zip file and put it into the **resourcepacks** folder. If you want to use the vanilla resource pack provided by Cocricot, it is recommended to use the 1.16.1 version.
+3. Download and install the Kaleido-Cocricot compatibility packs. The steps are the same as the Importing Blocks section.
+4. All done!
+
+**Note: There are still many problems with Cocricot support. Welcome to send a PR to the [conversion script](https://github.com/KaleidoMC/Kaleido/blob/1.16/scripts/compat.py) to fix the problems.**
