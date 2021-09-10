@@ -27,7 +27,7 @@ Now we have a Yuushya pack for your testing. (Artists: Cocofish&Xiao2)
 
 1. Download Java 1.12.2-Resourcepack & Mod from [Cocricot official website](https://cocricot.pics/)
 2. Extract the mod from the zip file and put it into the **resourcepacks** folder. If you want to use the vanilla resource pack provided by Cocricot, it is recommended to use the 1.16.1 version.
-3. Download and install the Kaleido-Cocricot compatibility packs. The steps are the same as the Importing Blocks section.
+3. Download and install the Kaleido-Cocricot compatibility packs. Just like steps in **Importing Blocks** section.
 4. All done!
 
 **Note: There are still many problems with Cocricot support. Welcome to send a PR to the [conversion script](https://github.com/KaleidoMC/Kaleido/blob/1.16/scripts/compat.py) to fix the problems.**
