@@ -31,6 +31,14 @@ Allowed values:
  - "directional": Solid block has 6 directional facing, like piston or observer block.
  - "pillar": Solid rotatable pillar, like log block.
 
+### `group`
+
+Allows player to right click block with empty hand to cycle models in the same group. Can be a namespaced string (ResourceLocation).
+
+### `nbt`
+
+Sets item's initial NBT. Can be an json object to represent the NBT.
+
 ### `behavior` or `behaviors`
 
 Behavior provides the ability to define interactive behaviors, like right-clicking block to sit there, or switch to another block.
