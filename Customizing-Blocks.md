@@ -9,6 +9,25 @@ But here are few points:
 2. `(blockstate).json` is not needed.
 3. Block's language key is "kaleido.decor.(namespace).(kaleido_definition)", if you want to rename or localize it.
 
+## OBJ Models
+
+To reference a OBJ model, you have to write an additional JSON file. For the format please check the model JSON part of [this tutorial](https://boson-english.v2mcdev.com/specialmodel/obj-model.html).
+
+Example:
+```json
+{
+  "loader": "forge:obj",
+  "model": "kaleido_test:models/kaleido/test.obj",
+  "flip-v": true,
+  "textures": {
+    "particle": "minecraft:block/dirt"
+  },
+  "detectCullableFaces": false,
+  "diffuseLighting": true,
+  "ambientToFullbright": false
+}
+```
+
 # Data Pack
 
 [Data Pack Wiki](https://minecraft.fandom.com/wiki/Data_Pack)
