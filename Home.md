@@ -13,8 +13,6 @@ Kaleido is a Forge mod that allows you to import customized blocks and items via
 
 ## Importing Blocks
 
-Now we have a Yuushya pack for your testing. (Artists: Cocofish&Xiao2)
-
 1. After first time launching game, a `openloader` folder will be generated in your game folder. Put your data and resource packs to the corresponding folder in it.
 2. Enter world
 3. Type `/reload` to reload datapack
