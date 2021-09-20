@@ -1,4 +1,4 @@
-## ConnectedTexturesMod
+# ConnectedTexturesMod
 
 Kaleido supoorts ConnectedTexturesMod. For details please check [CTM wiki](https://github.com/Chisel-Team/ConnectedTexturesMod/wiki).
 
