@@ -35,4 +35,4 @@ Kaleido is a Forge mod that allows you to import customized blocks and items via
 3. Download and install the [Kaleido-Yuushya compatibility packs](https://www.curseforge.com/minecraft/mc-mods/kaleido/files/3483339). Just like steps in **Importing Blocks** section.
 4. All done!
 
-**Note: There are still some problems with Cocricot support. Welcome to send a PR to the [conversion script](https://github.com/KaleidoMC/BridgeBuilder) to fix the problems.**
+**Note: There are still some problems with Cocricot and Yuushya support. Welcome to send a PR to the [conversion script](https://github.com/KaleidoMC/BridgeBuilder) to fix the problems.**
