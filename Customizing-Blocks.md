@@ -114,7 +114,8 @@ Sets block random offset type. Can be "NONE", "XYZ" or "XZ". "NONE" by default.
 {
    "shape": "block",
    "renderType": "cutout",
-   "glass": true
+   "glass": true,
+   "sound": "glass"
 }
 ```
 
