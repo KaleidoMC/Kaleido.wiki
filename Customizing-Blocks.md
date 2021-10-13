@@ -54,6 +54,10 @@ Allowed values:
 
 Allows player to right click block with empty hand to cycle models in the same group. Can be a namespaced string (ResourceLocation).
 
+### `sound`
+
+Sets block's sound type. "wood" by default. All sound types can be found [here](https://github.com/KaleidoMC/Kaleido/blob/1.16/src/main/java/snownee/kaleido/core/util/SoundTypeEnum.java).
+
 ### `nbt`
 
 Sets item's initial NBT. Can be an json object to represent the NBT.
@@ -90,7 +94,7 @@ Can be true or false. Removes collision shape. false by default.
 
 ### `glass`
 
-Can be true or false. Makes block behave like glass block. No shade and culling face. false by default.
+Can be true or false. Makes block behave like glass block. No shade and no culling face if its neighbor is the same block. false by default.
 
 ### `offset`
 
