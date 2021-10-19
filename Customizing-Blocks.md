@@ -56,21 +56,15 @@ Allows player to right click block with empty hand to cycle models in the same g
 
 ### `sound`
 
-Sets block's sound type. "wood" by default. All sound types can be found [here](https://github.com/KaleidoMC/Kaleido/blob/1.16/src/main/java/snownee/kaleido/core/util/SoundTypeEnum.java).
+Sets block's sound type. The default value depends on `template`. All sound types can be found [here](https://github.com/KaleidoMC/Kaleido/blob/1.16/src/main/java/snownee/kaleido/core/util/SoundTypeEnum.java).
 
 ### `nbt`
 
 Sets item's initial NBT. Can be an json object to represent the NBT.
 
-### `behavior` or `behaviors`
-
-Behavior provides the ability to define interactive behaviors, like right-clicking block to sit there, or switch to another block.
-
-Can be string or object, or a list of them. A string is equivalent to a object that only specifies the type to the string. You can define multiple behaviors using "behaviors".
-
 ### `price`
 
-Can be any natural number. Token amount that required to exchange this item. 1 by default.
+Can be any integer between 1 and 128. Token amount that required to exchange this item. 1 by default.
 
 ### `reward`
 
@@ -78,11 +72,11 @@ Can be true or false. If it is a reward, it will be automatically unlocked once 
 
 ***
 
-### *These following options are available only when `template` is not specified:*
+### *These following options are available only when `template` is not specified or `template` is "leaves" or "plant":*
 
 ### `renderType` or `renderTypes`
 
-Sets rendering layer for texture. Can be: "solid", "cutout", "cutoutMipped", "translucent", or a list of them. "solid" by default.
+Sets rendering layer for texture. Can be: "solid", "cutout", "cutoutMipped", "translucent", or a list of them. The default value depends on `template`. "solid" in most cases.
 
 ### `shape`
 
