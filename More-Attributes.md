@@ -35,3 +35,21 @@ Makes item edible.
 }
 }
 ```
+
+### `event.useOnBlock`
+
+ - value: Action object or objects
+
+Performs actions when a player right-clicks on the block.
+
+### `event.attackBlock`
+
+ - value: Action object or objects
+
+Performs actions when a player left-clicks on the block.
+
+### `event.projectileHit`
+
+ - value: Action object or objects
+
+Performs actions when a projectile hits on the block.
