@@ -2,6 +2,8 @@
 
 The Multipart is a feature that allows you to move, scale, rotate blocks, and stack multiple blocks to the same position.
 
+![](https://raw.githubusercontent.com/KaleidoMC/Kaleido/1.16/docs/pics/edit_multipart.png)
+
 Press Ctrl+F (by default) to change the targeting block to the multipart. Then press Ctrl+F again, or right-click it with empty hand, you can open a GUI to configure the multipart.
 
 In multipart GUI, you can drag or scroll to adjust the view of displaying multipart.
@@ -12,15 +14,21 @@ The changes you made will be applied immediately once you leave the GUI, except 
 
 # Chisel
 
+![](https://raw.githubusercontent.com/KaleidoMC/Kaleido/1.16/docs/pics/chisel_recipe.png)
+
 Chisel
 
 # Brush
 
+![](https://raw.githubusercontent.com/KaleidoMC/Kaleido/1.16/docs/pics/brush_recipe.png)
+
 # Mallet
+
+![](https://raw.githubusercontent.com/KaleidoMC/Kaleido/1.16/docs/pics/mallet_recipe.png)
 
 Mallet is the safe version of [Debug Stick](https://minecraft.fandom.com/wiki/Debug_Stick) that allows you to easily change block states in survival mode.
 
-from [Minecraft Wiki](https://minecraft.fandom.com/wiki/Debug_Stick):
+From [Minecraft Wiki](https://minecraft.fandom.com/wiki/Debug_Stick):
 > The debug stick can be used to change block states. Hitting the block allows players to select the block state key they wish to change, for an example, switching between the conditional and the facing block state keys for a command block. Using the block allows them to cycle through the valid values for the block state key, again as an example, the player can make the command block face, down, east, north, south, up, or west if they chose the facing block state key. Sneaking while hitting or using cycles through the block state keys or values in reverse order.
 
 You can only use mallet on some building blocks like fence, glass pane, or blocks from Kaleido.
