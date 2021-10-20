@@ -37,7 +37,7 @@ Example:
 
 `(kaleido_definition).json` is core file that define behaviors and properties. Every block or item should be defined in `data/(namespace)/kaleido/(kaleido_definition).json`. Namespace and file name need to be the same as corresponding model file in resource pack.
 
-All options are optional, which means you can simply put an empty object (`{}`) as content.
+All attributes are optional, which means you can simply put an empty object (`{}`) as content.
 
 ### `template`
 
@@ -57,6 +57,13 @@ Allows player to right click block with empty hand to cycle models in the same g
 ### `sound`
 
 Sets block's sound type. The default value depends on `template`. All sound types can be found [here](https://github.com/KaleidoMC/Kaleido/blob/1.16/src/main/java/snownee/kaleido/core/util/SoundTypeEnum.java).
+
+### `light`
+
+ - default: 0
+ - allowed value: [0, 15] integer
+
+Sets block's light value.
 
 ### `nbt`
 
