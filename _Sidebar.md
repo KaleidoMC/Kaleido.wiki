@@ -1,0 +1,6 @@
+* [Home](https://github.com/KaleidoMC/Kaleido/wiki)
+* [Customizing](https://github.com/KaleidoMC/Kaleido/wiki/Customizing)
+  * [More Attributes](https://github.com/KaleidoMC/Kaleido/wiki/More-Attributes)
+  * [Actions](https://github.com/KaleidoMC/Kaleido/wiki/Actions)
+* [Placement Preview](https://github.com/KaleidoMC/Kaleido/wiki/Placement-Preview)
+* [Mod Supports](https://github.com/KaleidoMC/Kaleido/wiki/Mod-Supports)
