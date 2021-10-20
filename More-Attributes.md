@@ -62,6 +62,13 @@ Performs actions when a player right-clicks on the block.
 }
 }
 ```
+```json
+{
+"event.useOnBlock": {
+  "action": "sit"
+}
+}
+```
 
 ### `event.attackBlock`
 
