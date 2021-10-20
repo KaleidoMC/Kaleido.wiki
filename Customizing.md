@@ -78,7 +78,7 @@ The default colors that tint the block. Index starts from 0 if there are more th
 
 ### `nbt`
 
- - value: Json object to represent the NBT
+ - value: Object to represent the NBT
 
 Sets item's initial NBT.
 
