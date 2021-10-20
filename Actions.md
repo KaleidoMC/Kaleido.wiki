@@ -1,0 +1,1 @@
+Action is the action performed when you trigger an event behavior like right-clicking a block.
