@@ -74,7 +74,7 @@ Can be true or false. If it is a reward, it will be automatically unlocked once 
 
 ### *These following options are available only when `template` is not specified or `template` is "leaves" or "plant":*
 
-### `renderType` or `renderTypes`
+### `renderType`
 
 Sets rendering layer for texture. Can be: "solid", "cutout", "cutoutMipped", "translucent", or a list of them. The default value depends on `template`. "solid" in most cases.
 
