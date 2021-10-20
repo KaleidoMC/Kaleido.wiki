@@ -38,9 +38,30 @@ Makes item edible.
 
 ### `event.useOnBlock`
 
- - value: Action object or objects
+ - value: Action string or object or a list of them.
 
 Performs actions when a player right-clicks on the block.
+
+#### Example:
+
+```json
+{
+"event.useOnBlock": {
+  "action": [
+    {
+      "type": "sit"
+    }
+  ]
+}
+}
+```
+```json
+{
+"event.useOnBlock": {
+  "action": [ "sit" ]
+}
+}
+```
 
 ### `event.attackBlock`
 
