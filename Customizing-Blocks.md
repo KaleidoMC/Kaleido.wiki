@@ -92,7 +92,7 @@ Can be true or false. Makes block behave like glass block. No shade and no culli
 
 ### `offset`
 
-Sets block random offset type. Can be "NONE", "XYZ" or "XZ". "NONE" by default.
+Sets block random offset type. Can be "none", "xyz" or "xz". "none" by default.
 
 ### Examples
 
