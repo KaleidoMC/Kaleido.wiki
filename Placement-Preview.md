@@ -4,4 +4,4 @@ Placement Preview feature lets you know how your block will (probably) be placed
 
 By default it is only enabled for some custom blocks. You can make it enabled for all the blocks in config file.
 
-The foundation code of Placement Preview is from [the PlacementPreview Mod](https://www.curseforge.com/minecraft/mc-mods/place-preview)
+The foundation code of Placement Preview is from [the PlacementPreview Mod](https://www.curseforge.com/minecraft/mc-mods/place-preview) by 3TUSK
