@@ -1,4 +1,5 @@
 * [Home](https://github.com/KaleidoMC/Kaleido/wiki)
+* [Tools](https://github.com/KaleidoMC/Kaleido/wiki/Tools)
 * [Customizing](https://github.com/KaleidoMC/Kaleido/wiki/Customizing)
   * [More Attributes](https://github.com/KaleidoMC/Kaleido/wiki/More-Attributes)
   * [Actions](https://github.com/KaleidoMC/Kaleido/wiki/Actions)
