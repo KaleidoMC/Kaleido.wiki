@@ -11,7 +11,7 @@ But here are few points:
 
 ## OBJ Models
 
-To reference a OBJ model, you have to write an additional JSON file. For the format please check the model JSON part of [this tutorial](https://boson-english.v2mcdev.com/specialmodel/obj-model.html).
+To reference an OBJ model, you have to write an additional JSON file. For the format please check the model JSON part of [this tutorial](https://boson-english.v2mcdev.com/specialmodel/obj-model.html).
 
 Example:
 ```json
