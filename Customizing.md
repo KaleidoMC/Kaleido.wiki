@@ -40,18 +40,21 @@ All attributes are optional, which means you can simply put an empty object (`{}
 
 ### `template`
 
-Uses pre-defined behaviors. Once specified, some options may not work.
-
-Allowed values:
- - "block": Standard solid block, like stone or diamond block.
- - "item": Not placeable.
- - "horizontal": Solid block has 4 horizontal facing, like carved pumpkin or glazed terracotta.
- - "directional": Solid block has 6 directional facing, like piston or observer block.
- - "pillar": Solid rotatable pillar, like log block.
+ - default: "none"
+ - value:
+   - "block": Standard solid block, like stone or diamond block.
+   - "item": Not placeable. Once specified, some attributes may not work.
+   - "horizontal": Solid block has 4 horizontal facing, like carved pumpkin or glazed terracotta. Once specified, some attributes may not work.
+   - "directional": Solid block has 6 directional facing, like piston or observer block. Once specified, some attributes may not work.
+   - "pillar": Solid rotatable pillar, like log block. Once specified, some attributes may not work.
+   - "leaves": No much difference from the default. But it will have special wave effect with Optifine.
+   - "plant": No much difference from the default. But it will have special wave effect with Optifine.
 
 ### `group`
 
-Allows player to right click block with empty hand to cycle models in the same group. Can be a namespaced string (ResourceLocation).
+ - value: String. String is a ResourceLocation.
+
+Allows player to right click block with empty hand to cycle models in the same group.
 
 ### `sound`
 
@@ -69,7 +72,7 @@ Sets block's light value.
 
 ### `tint`
 
- - value: String or string array. string is a block or item name that has tint, or a [CSS Legal Color Value](https://www.w3schools.com/cssref/css_colors_legal.asp)
+ - value: String or string array. String is a block or item name that has tint, or a [CSS Legal Color Value](https://www.w3schools.com/cssref/css_colors_legal.asp)
 
 The default colors that tint the block. Index starts from 0 if there are more than one tint.
 
@@ -95,27 +98,42 @@ If it is a reward, it will be automatically unlocked once a player unlocks all n
 
 ***
 
-### *These following options are available only when `template` is not specified or `template` is "leaves" or "plant":*
+### *These following attributes are available only when `template` is not specified or `template` is "leaves" or "plant":*
 
 ### `renderType`
 
-Sets rendering layer for texture. Can be: "solid", "cutout", "cutoutMipped", "translucent", or a list of them. The default value depends on `template`. "solid" in most cases.
+ - default: depends on `template`. "solid" in most cases.
+ - value: "solid", "cutout", "cutoutMipped", "translucent", or a list of them.
+
+Sets rendering layer for texture.
 
 ### `shape`
 
-Sets block's shape. Can be "empty", "block", or result from BlockBench's VoxelShape Generators plugin. "empty" by default.
+ - default: "empty"
+ - value: String. "empty", "block", or export result from BlockBench's VoxelShape Generators plugin.
+
+Sets block's shape.
 
 ### `noCollision`
 
-Can be true or false. Removes collision shape. false by default.
+ - default: false
+ - value: true or false
+
+Removes collision shape.
 
 ### `glass`
 
-Can be true or false. Makes block behave like glass block. No shade and no culling face if its neighbor is the same block. false by default.
+ - default: false
+ - value: true or false
+
+Makes block behave like glass block. No shade and no culling face if its neighbor is the same block.
 
 ### `offset`
 
-Sets block random offset type. Can be "none", "xyz" or "xz". "none" by default.
+ - default: "none"
+ - value: "none", "xyz" or "xz"
+
+Sets block random offset type. "xz" means it will offset based on X and Z axis.
 
 ### Examples
 
@@ -149,8 +167,7 @@ Sets block random offset type. Can be "none", "xyz" or "xz". "none" by default.
 ```json
 {
    "template":"directional",
-   "behavior":{
-      "type":"onUseBlock",
+   "event.onUseBlock":{
       "action":{
          "type":"transform",
          "block":"stone"
