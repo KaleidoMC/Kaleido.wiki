@@ -16,9 +16,11 @@ The changes you made will be applied immediately once you leave the GUI, except 
 
 ![](https://raw.githubusercontent.com/KaleidoMC/Kaleido/1.16/docs/pics/chisel_recipe.png)
 
-![](https://raw.githubusercontent.com/KaleidoMC/Kaleido/1.16/docs/pics/chisel_shapes.png)
-
 Chisel
+
+Here shows the base block and all the shapes currently you can chisel.
+
+![](https://raw.githubusercontent.com/KaleidoMC/Kaleido/1.16/docs/pics/chisel_shapes.png)
 
 # Brush
 
