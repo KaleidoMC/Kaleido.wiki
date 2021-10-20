@@ -32,7 +32,6 @@ Example:
 
 [Data Pack Wiki](https://minecraft.fandom.com/wiki/Data_Pack)
 
-
 ## (kaleido_definition).json
 
 `(kaleido_definition).json` is core file that define behaviors and properties. Every block or item should be defined in `data/(namespace)/kaleido/(kaleido_definition).json`. Namespace and file name need to be the same as corresponding model file in resource pack.
@@ -56,26 +55,43 @@ Allows player to right click block with empty hand to cycle models in the same g
 
 ### `sound`
 
-Sets block's sound type. The default value depends on `template`. All sound types can be found [here](https://github.com/KaleidoMC/Kaleido/blob/1.16/src/main/java/snownee/kaleido/core/util/SoundTypeEnum.java).
+ - default: depends on `template`
+ - value: String. All sound types can be found [here](https://github.com/KaleidoMC/Kaleido/blob/1.16/src/main/java/snownee/kaleido/core/util/SoundTypeEnum.java)
+
+Sets block's sound type.
 
 ### `light`
 
  - default: 0
- - allowed value: [0, 15] integer
+ - value: [0, 15] integer
 
 Sets block's light value.
 
+### `tint`
+
+ - value: String or string array. string is a block or item name that has tint, or a [CSS Legal Color Value](https://www.w3schools.com/cssref/css_colors_legal.asp)
+
+The default colors that tint the block. Index starts from 0 if there are more than one tint.
+
 ### `nbt`
 
-Sets item's initial NBT. Can be an json object to represent the NBT.
+ - value: Json object to represent the NBT
+
+Sets item's initial NBT.
 
 ### `price`
 
-Can be any integer between 1 and 128. Token amount that required to exchange this item. 1 by default.
+ - default: 1
+ - value: [1, 128] integer
+
+Token amount that required to exchange this item.
 
 ### `reward`
 
-Can be true or false. If it is a reward, it will be automatically unlocked once a player unlocks all normal item in the same namespace. false by default.
+ - default: false
+ - value: true or false
+
+If it is a reward, it will be automatically unlocked once a player unlocks all normal item in the same namespace.
 
 ***
 
