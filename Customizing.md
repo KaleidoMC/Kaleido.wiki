@@ -96,6 +96,8 @@ Token amount that required to exchange this item.
 
 If it is a reward, it will be automatically unlocked once a player unlocks all normal item in the same namespace.
 
+### [>> More attributes that contains interactive features](https://github.com/KaleidoMC/Kaleido/wiki/More-Attributes)
+
 ***
 
 ### *These following attributes are available only when `template` is not specified or `template` is "leaves" or "plant":*
