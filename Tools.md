@@ -20,7 +20,7 @@ Chisel allows you to create corresponding block shapes like stairs or slab from 
 
 Left-clicking block will cycle shapes from the block. Picking block will set the shape you want to create.
 
-Here shows the base block and all the shapes currently you can chisel.
+Here shows the base block and all the shapes currently you can chisel to.
 
 ![](https://raw.githubusercontent.com/KaleidoMC/Kaleido/1.16/docs/pics/chisel_shapes.png)
 
