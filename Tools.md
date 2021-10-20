@@ -4,7 +4,7 @@ The Multipart is a feature that allows you to move, scale, rotate blocks, and st
 
 ![](https://raw.githubusercontent.com/KaleidoMC/Kaleido/1.16/docs/pics/edit_multipart.png)
 
-Press Ctrl+F (by default) to change the targeting block to the multipart. Then press Ctrl+F again, or right-click it with empty hand, you can open a GUI to configure the multipart.
+Press Ctrl+F to change the targeting block to the multipart. Then press Ctrl+F again, or right-click it with empty hand, you can open a GUI to configure the multipart.
 
 In multipart GUI, you can drag or scroll to adjust the view of displaying multipart.
 
@@ -16,11 +16,21 @@ The changes you made will be applied immediately once you leave the GUI, except 
 
 ![](https://raw.githubusercontent.com/KaleidoMC/Kaleido/1.16/docs/pics/chisel_recipe.png)
 
+![](https://raw.githubusercontent.com/KaleidoMC/Kaleido/1.16/docs/pics/chisel_shapes.png)
+
 Chisel
 
 # Brush
 
 ![](https://raw.githubusercontent.com/KaleidoMC/Kaleido/1.16/docs/pics/brush_recipe.png)
+
+*The texture is temporary*
+
+Brush is a tool that you can pick or mix colors from world. Click the "pick" button with brush on a block, the brush will have that color. If the brush already has a color, if will be mixed with the existing color.
+
+Picking to the air will clear the existing color.
+
+Right-clicking on a dyeable custom block, the block will be recolored.
 
 # Mallet
 
