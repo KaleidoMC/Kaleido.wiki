@@ -31,6 +31,8 @@ Here shows the base block and all the shapes currently you can chisel to.
 *The texture is temporary*
 
 Brush is a tool that you can pick or mix colors from world. Click the "pick" button with brush on a block, the brush will have that color. If the brush already has a color, if will be mixed with the existing color.
+ - Hold ctrl: Disable color mixing
+ - Hold shift: Disable getting color from Vanilla's color tint
 
 Picking to the air will clear the existing color.
 
