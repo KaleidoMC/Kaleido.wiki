@@ -76,6 +76,13 @@ Sets block's light value.
 
 The default colors that tint the block. Index starts from 0 if there are more than one tint.
 
+### `uvlock`
+
+ - default: false
+ - value: true or false
+
+Locks the rotation of the texture of a block, if set to true.
+
 ### `nbt`
 
  - value: Object to represent the NBT
