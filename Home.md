@@ -22,14 +22,14 @@ Kaleido is a Forge mod that allows you to import customized blocks and items via
 ## Importing Cocricot Mod Blocks
 
 1. Download Java 1.12.2-Resourcepack & Mod from [Cocricot official website](https://cocricot.pics/)
-2. Extract the mod from the zip file and put it into the **resourcepacks** folder. If you want to use the vanilla resource pack provided by Cocricot, it is recommended to use the 1.16.1 version.
+2. Extract the mod from the zip file and put it into the **resourcepacks** folder and enable it. If you want to use the vanilla resource pack provided by Cocricot, it is recommended to use the 1.16.1 version.
 3. Download and install the [Kaleido-Cocricot compatibility packs](https://www.curseforge.com/minecraft/mc-mods/kaleido/files/3483339). Just like steps in **Importing Blocks** section.
 4. All done!
 
 ## Importing Yuushya Townscape Blocks
 
 1. Download [Yuushya Townscape](https://www.curseforge.com/minecraft/mc-mods/yuushya-townscape-fabric) and [Yuushya 16x](https://www.curseforge.com/minecraft/texture-packs/yuushya-16x)
-2. Put the mod file and resourcepack into the **resourcepacks** folder.
+2. Put the mod file and resourcepack into the **resourcepacks** folder and enable it.
 3. Download and install the [Kaleido-Yuushya compatibility packs](https://www.curseforge.com/minecraft/mc-mods/kaleido/files/3483339). Just like steps in **Importing Blocks** section.
 4. All done!
 
