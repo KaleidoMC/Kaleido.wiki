@@ -49,6 +49,7 @@ All attributes are optional, which means you can simply put an empty object (`{}
    - "pillar": Solid rotatable pillar, like log block. Once specified, some attributes may not work.
    - "leaves": No much difference from the default. But it will have special wave effect with Optifine.
    - "plant": No much difference from the default. But it will have special wave effect with Optifine.
+   - "stairs": You will need 3 models. (name).json, (name)_inner.json and (name)_outer.json. Just like vanilla stairs.
 
 ### `group`
 
